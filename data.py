@@ -159,7 +159,7 @@ GROUPS = [
                 "n": 20, "name": "Penicillin", "family": "Modern Scotch sour", "spirit": "Scotch",
                 "ing": ["2 oz blended Scotch", "¾ oz fresh lemon juice", "¾ oz honey-ginger syrup", "¼ oz Islay single malt, floated"],
                 "method": "Shake the first three; strain over ice; float the Islay; candied ginger.",
-                "video": "https://www.youtube.com/watch?v=u02e6z_qE1I", "channel": "Truffles On The Rocks",
+                "video": "https://www.youtube.com/watch?v=KB6lH5tCyjM", "channel": "The Educated Barfly",
                 "note": "Sam Ross, Milk &amp; Honey, 2005. Robert Simonson has called it one of the most travelled new cocktails of the century.",
             },
             {
