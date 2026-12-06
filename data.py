@@ -192,7 +192,7 @@ GROUPS = [
             },
             {
                 "n": 23, "name": "Clover Club", "family": "Golden Age gin", "spirit": "Gin",
-                "ing": ["1½ oz gin", "½ oz fresh lemon juice", "½ oz raspberry syrup", "½ oz egg white"],
+                "ing": ["1½ oz gin", "½ oz dry vermouth", "¾ oz fresh lemon juice", "¾ oz raspberry syrup", "1 egg white"],
                 "method": "Dry-shake, then shake with ice; strain up; raspberries.",
                 "video": "https://www.youtube.com/watch?v=Ui7dOJkmpl4", "channel": "The Educated Barfly",
                 "note": "A pre-Prohibition Philadelphia men's-club drink that is far more serious than its colour suggests.",
