@@ -83,6 +83,7 @@ MAP = [
     ("demerara syrup", "Demerara / rich syrup"),
     ("rich syrup", "Demerara / rich syrup"),
     ("honey-ginger syrup", "Honey syrup"),
+    ("ginger syrup", "Ginger syrup"),
     ("honey syrup", "Honey syrup"),
     ("ginger beer", "Ginger beer"),
     ("grapefruit soda", "Grapefruit soda"),
@@ -111,6 +112,7 @@ MAP = [
     ("bourbon", "Bourbon"),
     ("blended Scotch", "Blended Scotch"),
     ("Islay single malt", "Islay single malt"),
+    ("Laphroaig", "Islay single malt"),
     ("rye", "Rye, 100 proof"),              # bare "rye": A La Louisiane, Vieux Carre
 
     # --- brandy --------------------------------------------------------------

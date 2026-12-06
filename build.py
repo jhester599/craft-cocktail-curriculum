@@ -19,7 +19,7 @@ import start
 # Metric conversion: appends an approximate ml figure after every imperial
 # measurement in ingredient lines and method text.
 # ---------------------------------------------------------------------------
-FRAC = {"\u00bd":.5, "\u00bc":.25, "\u00be":.75, "\u2153":1/3, "\u2154":2/3, "\u215b":.125}
+FRAC = {"\u00bd":.5, "\u00bc":.25, "\u00be":.75, "\u2153":1/3, "\u2154":2/3, "\u215b":.125, "\u215c":.375}
 FRAC_CLASS = "".join(FRAC.keys())
 
 def _ml(v, per):
@@ -106,7 +106,7 @@ NON_OHLQ = {
     "Aperol", "Sweet vermouth", "Dry vermouth", "Blanc aperitif",
     "Aromatic bitters", "Creole bitters", "Orange bitters", "Mole / chocolate bitters",
     "Orange flower water", "Orgeat", "Cream of coconut", "Raspberry syrup",
-    "Demerara / rich syrup", "Honey syrup", "Ginger beer", "Grapefruit soda",
+    "Demerara / rich syrup", "Honey syrup", "Ginger syrup", "Ginger beer", "Grapefruit soda",
     "Tomato juice", "Cocktail cherries",
     # Waves-only: grenadine has no appendix row but is still a grocery buy.
     "Grenadine",
@@ -189,7 +189,7 @@ def resolve_line(line):
         for i in range(st, e):
             chars[i] = " "
     rest = re.sub(r"\([^)]*\)", " ", "".join(chars))
-    rest = re.sub(r"[\d\u00bc\u00bd\u00be\u2153\u2154\u215b:~,.\-\u2013;/&+]+", " ", rest)
+    rest = re.sub(r"[\d\u00bc\u00bd\u00be\u2153\u2154\u215b\u215c:~,.\-\u2013;/&+]+", " ", rest)
     rest = re.sub(r"\b(oz|ml|l|tsp|cup|dash|dashes|drop|drops|barspoon|fresh|to|top|of|or"
                   r"|and|a|the|large|handful|pinch|batch|serves|optional|floated|float|proof"
                   r"|amp|egg|whole|hot|leaves|juice|syrup|nectar|wedge|homemade|pomegranate"
