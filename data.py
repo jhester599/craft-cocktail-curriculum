@@ -157,7 +157,7 @@ GROUPS = [
             },
             {
                 "n": 20, "name": "Penicillin", "family": "Modern Scotch sour", "spirit": "Scotch",
-                "ing": ["2 oz blended Scotch", "¾ oz fresh lemon juice", "⅜ oz honey syrup", "⅜ oz ginger syrup", "Laphroaig 10 float"],
+                "ing": ["2 oz blended Scotch", "¾ oz fresh lemon juice", "⅜ oz honey syrup", "⅜ oz ginger syrup", "¼ oz Laphroaig 10, floated"],
                 "method": "Shake the first four; strain over ice; float the Laphroaig; candied ginger.",
                 "video": "https://www.youtube.com/watch?v=KB6lH5tCyjM", "channel": "The Educated Barfly",
                 "note": "Sam Ross, Milk &amp; Honey, 2005. Robert Simonson has called it one of the most travelled new cocktails of the century.",
